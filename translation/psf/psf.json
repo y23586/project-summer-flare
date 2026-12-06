@@ -48,16 +48,28 @@
     "fr-FR": "Le point de réapparition change au fil de votre progression."
   },
   "notice_update_history": {
-    "ja-JP": "更新履歴<br>v1.3.0 (2026/10/11)<br>・多言語対応<br>・一部のセリフの内容を更新<br>・表示上のバグ修正<br><br>v1.2.0 (2024/8/26)<br>・Unity 2022対応<br>・音声まわりのバグ修正<br>・更新履歴を追加",
-    "en-US": "Update History<br>v1.3.0 (2026/10/11)<br>• Adds multilingual support<br>• Updates some dialogue<br>• Fixes display bugs<br><br>v1.2.0 (2024/8/26)<br>• Adds Unity 2022 support<br>• Fixes audio-related bugs<br>• Adds update history",
-    "ko-KR": "업데이트 내역<br>v1.3.0 (2026/10/11)<br>・다국어 지원<br>・일부 대사 내용 업데이트<br>・표시 관련 버그 수정<br><br>v1.2.0 (2024/8/26)<br>・Unity 2022 지원<br>・음성 관련 버그 수정<br>・업데이트 내역 추가",
-    "zh-CN": "更新记录<br>v1.3.0 (2026/10/11)<br>・多语言支持<br>・更新部分台词内容<br>・修复显示相关问题<br><br>v1.2.0 (2024/8/26)<br>・支持 Unity 2022<br>・修复音频相关问题<br>・添加更新记录",
-    "zh-TW": "更新紀錄<br>v1.3.0 (2026/10/11)<br>・支援多語言<br>・更新部分台詞內容<br>・修正顯示相關問題<br><br>v1.2.0 (2024/8/26)<br>・支援 Unity 2022<br>・修正音訊相關問題<br>・新增更新紀錄",
-    "ru-RU": "История обновлений<br>v1.3.0 (2026/10/11)<br>• Добавляется поддержка нескольких языков<br>• Обновляются некоторые реплики<br>• Исправляются ошибки отображения<br><br>v1.2.0 (2024/8/26)<br>• Добавляется поддержка Unity 2022<br>• Исправляются ошибки звука<br>• Добавляется история обновлений",
-    "es-ES": "Historial de actualizaciones<br>v1.3.0 (2026/10/11)<br>• Compatibilidad con varios idiomas<br>• Actualización de algunos diálogos<br>• Corrección de errores de visualización<br><br>v1.2.0 (2024/8/26)<br>• Compatibilidad con Unity 2022<br>• Corrección de errores de audio<br>• Se añade el historial de actualizaciones",
-    "pt-BR": "Histórico de atualizações<br>v1.3.0 (2026/10/11)<br>• Suporte a vários idiomas<br>• Atualização de algumas falas<br>• Correção de bugs de exibição<br><br>v1.2.0 (2024/8/26)<br>• Suporte ao Unity 2022<br>• Correção de bugs de áudio<br>• Adição do histórico de atualizações",
-    "de-DE": "Änderungsverlauf<br>v1.3.0 (2026/10/11)<br>• Unterstützung für mehrere Sprachen<br>• Einige Dialogtexte werden aktualisiert<br>• Anzeigefehler werden behoben<br><br>v1.2.0 (2024/8/26)<br>• Unterstützung für Unity 2022<br>• Audiofehler werden behoben<br>• Änderungsverlauf wird hinzugefügt",
-    "fr-FR": "Historique des mises à jour<br>v1.3.0 (2026/10/11)<br>• Prise en charge de plusieurs langues<br>• Mise à jour de certaines répliques<br>• Correction de bugs d’affichage<br><br>v1.2.0 (2024/8/26)<br>• Prise en charge de Unity 2022<br>• Correction de bugs audio<br>• Ajout de l’historique des mises à jour"
+    "ja-JP": "更新履歴<br>v1.3.1 (2026/12/6)<br>・中国語（繁体字）のローカライズを改善<br>・一部オブジェクトのカラーリングを改善<br><br>v1.3.0 (2026/10/11)<br>・多言語対応<br>・一部のセリフの内容を更新<br>・表示上のバグ修正",
+    "en-US": "Update History<br>v1.3.1 (2026/12/6)<br>• Improves Traditional Chinese localization<br>• Improves the color schemes of some objects<br><br>v1.3.0 (2026/10/11)<br>• Adds multilingual support<br>• Updates some dialogue<br>• Fixes display bugs",
+    "ko-KR": "업데이트 내역<br>v1.3.1 (2026/12/6)<br>・중국어(번체) 현지화 개선<br>・일부 오브젝트의 색상 개선<br><br>v1.3.0 (2026/10/11)<br>・다국어 지원<br>・일부 대사 내용 업데이트<br>・표시 관련 버그 수정",
+    "zh-CN": "更新记录<br>v1.3.1 (2026/12/6)<br>・改进繁体中文本地化<br>・改进部分物体的配色<br><br>v1.3.0 (2026/10/11)<br>・多语言支持<br>・更新部分台词内容<br>・修复显示相关问题",
+    "zh-TW": "更新紀錄<br>v1.3.1 (2026/12/6)<br>・改善繁體中文在地化<br>・改善部分物件的配色<br><br>v1.3.0 (2026/10/11)<br>・支援多語言<br>・更新部分台詞內容<br>・修正顯示相關問題",
+    "ru-RU": "История обновлений<br>v1.3.1 (2026/12/6)<br>• Улучшается локализация на традиционный китайский язык<br>• Улучшается цветовое оформление некоторых объектов<br><br>v1.3.0 (2026/10/11)<br>• Добавляется поддержка нескольких языков<br>• Обновляются некоторые реплики<br>• Исправляются ошибки отображения",
+    "es-ES": "Historial de actualizaciones<br>v1.3.1 (2026/12/6)<br>• Mejora de la localización al chino tradicional<br>• Mejora de la gama de colores de algunos objetos<br><br>v1.3.0 (2026/10/11)<br>• Compatibilidad con varios idiomas<br>• Actualización de algunos diálogos<br>• Corrección de errores de visualización",
+    "pt-BR": "Histórico de atualizações<br>v1.3.1 (2026/12/6)<br>• Melhoria na localização em chinês tradicional<br>• Melhoria no esquema de cores de alguns objetos<br><br>v1.3.0 (2026/10/11)<br>• Suporte a vários idiomas<br>• Atualização de algumas falas<br>• Correção de bugs de exibição",
+    "de-DE": "Änderungsverlauf<br>v1.3.1 (2026/12/6)<br>• Verbesserung der Lokalisierung für traditionelles Chinesisch<br>• Verbesserung der Farbgestaltung einiger Objekte<br><br>v1.3.0 (2026/10/11)<br>• Unterstützung für mehrere Sprachen<br>• Einige Dialogtexte werden aktualisiert<br>• Anzeigefehler werden behoben",
+    "fr-FR": "Historique des mises à jour<br>v1.3.1 (2026/12/6)<br>• Amélioration de la localisation en chinois traditionnel<br>• Amélioration des couleurs de certains objets<br><br>v1.3.0 (2026/10/11)<br>• Prise en charge de plusieurs langues<br>• Mise à jour de certaines répliques<br>• Correction de bugs d’affichage"
+  },
+  "notice_update_history_earlier": {
+    "ja-JP": "v1.2.0 (2024/8/26)<br>・Unity 2022対応<br>・音声まわりのバグ修正<br>・更新履歴を追加",
+    "en-US": "v1.2.0 (2024/8/26)<br>• Adds Unity 2022 support<br>• Fixes audio-related bugs<br>• Adds update history",
+    "ko-KR": "v1.2.0 (2024/8/26)<br>・Unity 2022 지원<br>・음성 관련 버그 수정<br>・업데이트 내역 추가",
+    "zh-CN": "v1.2.0 (2024/8/26)<br>・支持 Unity 2022<br>・修复音频相关问题<br>・添加更新记录",
+    "zh-TW": "v1.2.0 (2024/8/26)<br>・支援 Unity 2022<br>・修正音訊相關問題<br>・新增更新紀錄",
+    "ru-RU": "v1.2.0 (2024/8/26)<br>• Добавляется поддержка Unity 2022<br>• Исправляются ошибки звука<br>• Добавляется история обновлений",
+    "es-ES": "v1.2.0 (2024/8/26)<br>• Compatibilidad con Unity 2022<br>• Corrección de errores de audio<br>• Se añade el historial de actualizaciones",
+    "pt-BR": "v1.2.0 (2024/8/26)<br>• Suporte ao Unity 2022<br>• Correção de bugs de áudio<br>• Adição do histórico de atualizações",
+    "de-DE": "v1.2.0 (2024/8/26)<br>• Unterstützung für Unity 2022<br>• Audiofehler werden behoben<br>• Änderungsverlauf wird hinzugefügt",
+    "fr-FR": "v1.2.0 (2024/8/26)<br>• Prise en charge de Unity 2022<br>• Correction de bugs audio<br>• Ajout de l’historique des mises à jour"
   },
   "title_protocol": {
     "ja-JP": "VRインスタレーションプロトコル",
